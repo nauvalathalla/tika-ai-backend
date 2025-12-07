@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+numpy
+statsmodels
+google-generativeai
+sqlalchemy
+pymysql
+python-dotenv
+python-multipart
+cryptography
